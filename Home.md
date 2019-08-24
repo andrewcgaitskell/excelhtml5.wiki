@@ -1,4 +1,9 @@
 Welcome to the excelhtml5 wiki!
+setting up web server
+
+https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md
+
+
 
 git reminders
 
