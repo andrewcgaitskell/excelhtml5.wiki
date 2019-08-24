@@ -1,0 +1,12 @@
+Welcome to the excelhtml5 wiki!
+
+git reminders
+
+having created a local file
+sudo git add .
+sudo git commit -m "changes"
+sudo git config --global user.name "andrewcgaitskell"
+sudo git config --global user.name "andrewcgaitskell"
+sudo git config --global user.email "andrew@gaitskell.com"
+sudo git push origin master
+
