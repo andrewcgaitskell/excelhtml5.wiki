@@ -10,3 +10,6 @@ sudo git config --global user.name "andrewcgaitskell"
 sudo git config --global user.email "andrew@gaitskell.com"
 sudo git push origin master
 
+to get a change made on github
+sudo git pull origin master
+
